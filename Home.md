@@ -9,6 +9,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 
 - **[Structure and Run](Structure-and-Run)** — Every sample file (`Makefile`, Java stacks, C++ scheduler & string reversal, C ciphers, Python utilities, PHP search evaluation, Oracle SQL), `make test` / `make lint`, and CI checks
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Modernizing polyglot CS coursework with strict compiler flags and zero-dependency offline tests
+
 ## What Was Explored Here
 
 - Refreshing multi-language CS coursework with strict warning-as-error compilation (`-std=c11 -Wall -Wextra -Wpedantic -Werror`, `-std=c++17`, `javac -Xlint:all -Werror`)
